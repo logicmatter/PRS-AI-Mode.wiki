@@ -1,15 +1,112 @@
-# PointMatter.AI Wiki!
-A platform for managing faccility reporting, analytics and monitoring realtime compliance
+# 🚀 PointMatter.AI Wiki
 
-|  Project | Opportunity | MVP Features | Differred |
-|-------------|-------------|----------|------------------|
-| Projet 1 - <br> PRS AI Platformn v5.0 | A Full AI Driven Autonomous Maintenance for Facility Comtrol Systems & Iot Devices  <br><img src="https://github.com/user-attachments/assets/115dd297-2cda-485a-8a3d-5f5e4b6dcac9" width="80%"> | *Connectors*<br> - Compass COnnector - Forge Edge Connector - Tridium Connector - NDS (Tridium) Connector | |
-| Projet 2 - <br> PRS AI Mode | <img src="https://github.com/user-attachments/assets/254cb79f-4acb-41d9-8e45-e4d774d3b9f7" width="80%"> | PRS v3.1 Ai-Mode UI/UX features <br> Provide Ai-Mode UX <br> Enhance existing features to be enhanced using AI | 1. Improve usability<br>2. LLM/Chat to manage reports<br>3. Dashboards for Compliance Monitoring | |
+A platform for managing facility reporting, analytics, and monitoring real-time compliance.
 
+---
 
+## 📘 Welcome to the Project PointMatter-AI
 
+This wiki supports the development of the **PRS-AI platform initiatives** — MVPs that demonstrate an AI-first approach from idea to prototype for smart building analytics and automation. Specific successful projects will be selected to become part of future PRS versions.
 
-----
+- [👥 Team & Roles](Team)
+- [📚 Glossary & Terms](Glossary)
+
+---
+
+## 🎯 MVP Tracker
+
+Each MVP is independently scoped, tracked via issues, and documented in the wiki.
+
+### 🔧 Current MVPs
+
+| MVP | Status | Title | Description |
+|-----|--------|-------|-------------|
+| [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) <br> [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [AI UX for PRS v3.1 (AI Mode)](AI-UX) | Enable AI Mode in PRS v3.1 using key UX components |
+| [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) <br> [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [AI-based Predictive Analytics](AI-Predict) | Identify metrics, KPIs, dashboards to support natural language queries |
+| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) <br> [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [IFTTT Rules Interface for AI Mode](AI-IFTTT) | Rule-building UX for AI-driven compliance and automation |
+| [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) <br> [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [AI ChatBot Interface for PRS](AI-Chat) | Integrate LLM-based chatbot for natural language interactions |
+
+---
+
+### 🔬 Research MVPs
+
+| MVP | Status | Title | Description |
+|-----|--------|-------|-------------|
+| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) <br> [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [AI WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
+| [mvp6-ai-rag](../issues?milestone=mvp6-ai-rag) <br> [➕ Create Issue](../issues/new?milestone=mvp6-ai-rag) | 🔵 In Research | [AI RAG Integration](AI-RAG) | Enable natural language search with embeddings and LLM |
+| [mvp7-ai-agent](../issues?milestone=mvp7-ai-agent) <br> [➕ Create Issue](../issues/new?milestone=mvp7-ai-agent) | 🔵 In Research | [AI Agent Automation](AI-Agent) | Agentic strategy for automated tasks in PRS AI Mode |
+
+---
+
+### 🔮 Future MVPs
+
+| MVP | Status | Title | Description |
+|-----|--------|-------|-------------|
+| [mvp8-ai-autonomy](../issues?milestone=mvp8-ai-autonomy) <br> [➕ Create Issue](../issues/new?milestone=mvp8-ai-autonomy) | 🟣 Future | [Autonomous Maintenance](AI-Autonomy) | Enable PRS to take actions in BMS analytics |
+| [mvp9-digi-twin](../issues?milestone=mvp9-digi-twin) <br> [➕ Create Issue](../issues/new?milestone=mvp9-digi-twin) | 🟣 Future | [Digital Twin](Digi-Twin) | Simulate environmental conditions to optimize system behavior |
+
+---
+
+## 🧠 Design & Architecture
+
+- [📐 High-Level Architecture](HLD)
+- [🎨 UX Mockups](UXMockups)
+- [🧪 Usability Design](Usability)
+- [🧩 Prototype Features](ProtoFeat)
+- [🔌 Integration & API Design](APIDesign)
+- [🔄 Data Flow & Pipeline](FlowDesign)
+- [🧠 AI Model Design](ModelDesign)
+- [💾 Data Storage](DBDesign)
+
+---
+
+## 🛡️ Conventions
+
+- [🧑‍💻 Coding Guidelines](Guidelines)
+- [🧪 Testing Approach](Testing)
+- [🔐 Security Considerations](Security)
+- [⚙️ Performance Optimization](Performance)
+- [🧰 Tools & Dependencies](Tools)
+- [🚀 Setup Instructions](Setup)
+- [🔧 Environment Variables](Env)
+- [🔁 CI/CD Pipeline](Pipeline)
+- [📦 Deployment Guide](Deploy)
+
+---
+
+## 📌 Quick Links
+
+| Link | |
+|------|--|
+| [🔗 Main Repository](../) | [📅 All Milestones](../issues?milestone=) |
+| [📂 All Open Issues](../issues?status=new&status=open) | [📝 Release Notes](Releases-Notes) |
+
+---
+
+## 🧾 Standards for Issues and Milestones
+
+- Issues are tracked using [GitHub Issues](../issues)
+  - `new`: Backlog  
+  - `open`: In progress  
+  - `resolved`: Completed  
+  - `on hold`: Blocked or paused  
+  - `invalid` / `duplicate`: Triaged out
+- Each MVP corresponds to a GitHub milestone.
+- [Create New Issue](../issues/new) and assign it to a milestone.
+
+---
+
+## 📊 Project Overview Table
+
+| Project | Opportunity | MVP Features | Deferred |
+|---------|-------------|--------------|----------|
+| **Project 1**<br>PRS AI Platform v5.0 | Autonomous Maintenance for Facility Control Systems & IoT | - Compass Connector<br>- Forge Edge Connector<br>- Tridium Connector<br>- NDS Connector | TBD |
+| **Project 2**<br>PRS AI Mode | ![AI Mode UI](https://github.com/user-attachments/assets/254cb79f-4acb-41d9-8e45-e4d774d3b9f7) | - AI-Mode UX<br>- LLM-powered reporting<br>- Compliance dashboards | - Usability improvements<br>- LLM Chat management<br>- Enhanced compliance dashboards |
+
+---
+
+✍️ _This Wiki documents work in progress for the PointMatter-AI initiative._
+
 
 
 
