@@ -4,7 +4,8 @@
 **Metrics Module Overview
 **This module provides a comprehensive framework for computing key performance indicators (KPIs) on time-series sensor data to support monitoring, analytics, and predictive modeling.
 
-![pmmetrics python comp.png](https://bitbucket.org/repo/o7bB8j8/images/3716904883-pmmetrics%20python%20comp.png)
+![image](https://github.com/user-attachments/assets/cb425859-b92d-43db-8018-6dcdb37eea37)
+
 
 It operates in three main stages:
 
