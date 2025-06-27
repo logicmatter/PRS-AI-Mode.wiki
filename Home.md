@@ -23,8 +23,15 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 |-----|--------|-------|-------------|
 | [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) <br> [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[mvp‐1: AI UX for PRS v3.1 (AI Mode)]] | Enable AI Mode in PRS v3.1 using key UX components |
 | [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) <br> [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2 ‐ PMMetrics for AI‐based Predictive Analytics]] | Identify metrics, KPIs, dashboards to support natural language queries |
-| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) <br> [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [IFTTT Rules Interface for AI Mode](AI-IFTTT) | Rule-building UX for AI-driven compliance and automation |
-| [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) <br> [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [AI ChatBot Interface for PRS](AI-Chat) | Integrate LLM-based chatbot for natural language interactions |
+
+
+
+### 🔧 Mext MVPs
+
+| MVP | Status | Title | Description |
+|-----|--------|-------|-------------|
+| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) <br> [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules Interface for AI Mode]] | Rule-building UX for AI-driven compliance and automation |
+| [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) <br> [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [mvp-4: AI ChatBot Interface for PRS]]| Integrate LLM-based chatbot for natural language interactions |
 
 ---
 
