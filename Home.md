@@ -21,7 +21,8 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 
 | MVP | Status | Title | Description |
 |-----|--------|-------|-------------|
-| [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) <br> [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [AI UX for PRS v3.1 (AI Mode)](AI-UX) | Enable AI Mode in PRS v3.1 using key UX components |
+| [Create Issue for mvp1-ai-ux](../../issues/new?title=[mvp1-ai-ux]+New+Issue&labels=OPEN&body=Milestone:+mvp1-ai-ux)
+ <br> [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [AI UX for PRS v3.1 (AI Mode)](AI-UX) | Enable AI Mode in PRS v3.1 using key UX components |
 | [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) <br> [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [AI-based Predictive Analytics](AI-Predict) | Identify metrics, KPIs, dashboards to support natural language queries |
 | [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) <br> [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [IFTTT Rules Interface for AI Mode](AI-IFTTT) | Rule-building UX for AI-driven compliance and automation |
 | [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) <br> [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [AI ChatBot Interface for PRS](AI-Chat) | Integrate LLM-based chatbot for natural language interactions |
