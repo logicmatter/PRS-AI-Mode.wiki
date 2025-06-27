@@ -3,6 +3,7 @@
 **Metrics Module Overview
 **This module provides a comprehensive framework for computing key performance indicators (KPIs) on time-series sensor data to support monitoring, analytics, and predictive modeling.
 
+[[mvp-2 : Architecture & Design]]
 
 ![image](https://github.com/user-attachments/assets/551bcd83-cd92-4190-9bf1-fe999f869587)
 
