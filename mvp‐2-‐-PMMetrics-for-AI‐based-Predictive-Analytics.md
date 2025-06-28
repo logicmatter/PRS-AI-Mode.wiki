@@ -5,6 +5,9 @@
 
 [[mvp-2 : Architecture & Design]]
 
+
+![image](https://github.com/user-attachments/assets/0cba8abf-f094-4f57-a067-3ea2ec4c4f71)
+
 ![image](https://github.com/user-attachments/assets/551bcd83-cd92-4190-9bf1-fe999f869587)
 
 It operates in three main stages:
@@ -341,6 +344,48 @@ User <-- PMPut : <b>[8.]</b> OK
 
 
 NoteCompute =d[#lightgreen]=> app
+
+@enduml
+
+```
+
+```
+@startuml
+!theme mars
+@startuml
+!theme mars
+skinparam componentStyle rectangle
+
+package "App Layer" {
+  entity "Dashboard UI"
+}
+
+package "Service Layer" {
+  interface "REST API Service"
+}
+
+package "Manager Layer" {
+  [MetricsManager]
+  [MetricsGenerator]
+}
+
+package "Storage Layer" {
+  [Retriever]
+  [Subscriber]
+  [Publisher]
+}
+
+' Relationships
+[Dashboard UI] --> [REST API Service] : calls
+[REST API Service] --> [MetricsManager] : delegates request
+[MetricsManager] --> [MetricsGenerator] : computes metrics
+[MetricsManager] <--> [Subscriber] : fetch cached metrics
+[MetricsManager] <--> [Retriever] : fetch raw data
+[MetricsManager] --> [Publisher] : save computed metrics
+database "PGSQL" as db
+[Retriever] <-- db
+[Subscriber] <-- db
+[Publisher] --> db
 
 @enduml
 
