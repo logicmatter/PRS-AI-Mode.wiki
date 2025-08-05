@@ -25,12 +25,14 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 
 
 
-### 🔧 Mext MVPs
+### 🔧 BMAD Method Augment PRS Gap Features
 
 | MVP | Status | Title | Description |
 |-----|--------|-------|-------------|
 | [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) <br> [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2 ‐ PMMetrics for AI‐based Predictive Analytics]] | Identify metrics, KPIs, dashboards to support natural language queries |
 | [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) <br> [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules Interface for AI Mode]] | Rule-building UX for AI-driven compliance and automation |
+| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) <br> [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [AI WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
+
 
 
 ---
@@ -39,8 +41,8 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 
 | MVP | Status | Title | Description |
 |-----|--------|-------|-------------|
-| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) <br> [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [AI WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
 | [mvp6-ai-rag](../issues?milestone=mvp6-ai-rag) <br> [➕ Create Issue](../issues/new?milestone=mvp6-ai-rag) | 🔵 In Research | [AI RAG Integration](AI-RAG) | Enable natural language search with embeddings and LLM |
+| [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) <br> [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [mvp-4: AI ChatBot Interface for PRS]]| Integrate LLM-based chatbot for natural language interactions |
 | [mvp7-ai-agent](../issues?milestone=mvp7-ai-agent) <br> [➕ Create Issue](../issues/new?milestone=mvp7-ai-agent) | 🔵 In Research | [AI Agent Automation](AI-Agent) | Agentic strategy for automated tasks in PRS AI Mode |
 
 ---
