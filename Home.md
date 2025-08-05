@@ -24,7 +24,7 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
 | [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) | [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[mvp‐1: AI‐Mode PRS v3.1 UX]] | Enable AI Mode in PRS v3.1 using key UX components |
-| [mvp10-rt-gateway](../issues?milestone=mvp10-rt-gateway) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gateway) | 🟢 In Progress | [[mvp‐10: Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
+| [mvp10-rt-gtw](../issues?milestone=mvp10-rt-gtw) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gtw) | 🟢 In Progress | [[mvp‐10: Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
 
 ---
 ### 🔧 2. New PRS Features
@@ -32,7 +32,9 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 |---------------|-------|--------|-------|-------------|
 | [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2: PMMetrics Service]] | Identify metrics, KPIs, dashboards to support natural language queries |
 | [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules App]] | Rule-building UX for AI-driven compliance and automation |
-| [mvp11-ai-event(../issues?milestone=mvp11-ai-event) | [➕ Create Issue](../issues/new?milestone=mvp11-ai-event) | 🔵 In Research | [[mvp-11: Compliance Event Service]]  | Processes Rules, Metrics and generates Events and annotaitons |
+
+
+| [mvp11-event(../issues?milestone=mvp11-event) | [➕ Create Issue](../issues/new?milestone=mvp11-event) | 🔵 In Research | [[mvp-11: Compliance Event Service]]  | Processes Rules, Metrics and generates Events and annotaitons |
 | [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [[mvp-5:  WorkOrder App]]  | Rule-based work order creation and automation |
 
 ### 🔬 3. AI Chat & Agentic Feature 
