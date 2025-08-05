@@ -24,23 +24,23 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
 | [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) | [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[AI‐Mode PRS v3.1 UX]] | Enable AI Mode in PRS v3.1 using key UX components |
-| [mvp10-rt-gtw](../issues?milestone=mvp10-rt-gtw) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gtw) | 🟢 In Progress | [[mvp‐10: Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
+| [mvp10-rt-gtw](../issues?milestone=mvp10-rt-gtw) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gtw) | 🟢 In Progress | [[Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
 
 ---
 ### 🔧 2. New PRS Features
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2: PMMetrics Service]] | Identify metrics, KPIs, dashboards to support natural language queries |
-| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules App]] | Rule-building UX for AI-driven compliance and automation |
-| [mvp11-event](../issues?milestone=mvp11-event) | [➕ Create Issue](../issues/new?milestone=mvp11-event) | 🔵 In Research | [[mvp-11: Compliance Event Service]]  | Processes Rules, Metrics and generates Events and annotaitons |
-| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [[mvp-5:  WorkOrder App]]  | Rule-based work order creation and automation |
+| [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[PMMetrics Service]] | Identify metrics, KPIs, dashboards to support natural language queries |
+| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[IFTTT Rules App]] | Rule-building UX for AI-driven compliance and automation |
+| [mvp11-event](../issues?milestone=mvp11-event) | [➕ Create Issue](../issues/new?milestone=mvp11-event) | 🔵 In Research | [[Compliance Event Service]]  | Processes Rules, Metrics and generates Events and annotaitons |
+| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [[Annotated WorkOrder App]]  | Rule-based work order creation and automation |
 
 ### 🔬 3. AI Chat & Agentic Feature 
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp6-ai-rag](../issues?milestone=mvp6-ai-rag) | [➕ Create Issue](../issues/new?milestone=mvp6-ai-rag) | 🔵 In Research | [[mvp 6 - AI RAG Service]] | Enable natural language search with embeddings and LLM |
-| [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) | [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [mvp-4: AI ChatBot Interface for PRS](AI-Chat) | Integrate LLM-based chatbot for natural language interactions |
-| [mvp7-ai-agent](../issues?milestone=mvp7-ai-agent) | [➕ Create Issue](../issues/new?milestone=mvp7-ai-agent) | 🔵 In Research | [AI Agent Automation](AI-Agent) | Agentic strategy for automated tasks in PRS AI Mode |
+| [mvp6-ai-rag](../issues?milestone=mvp6-ai-rag) | [➕ Create Issue](../issues/new?milestone=mvp6-ai-rag) | 🔵 In Research | [[AI RAG Service]] | Enable natural language search with embeddings and LLM |
+| [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) | [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [[AI ChatBot App]] | Integrate LLM-based chatbot for natural language interactions |
+| [mvp7-ai-agent](../issues?milestone=mvp7-ai-agent) | [➕ Create Issue](../issues/new?milestone=mvp7-ai-agent) | 🔵 In Research | [[AI Agent Automation Service]] | Agentic strategy for automated tasks in PRS AI Mode |
 
 
 ---
@@ -49,8 +49,8 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp8-ai-autonomy](../issues?milestone=mvp8-ai-autonomy) | [➕ Create Issue](../issues/new?milestone=mvp8-ai-autonomy) | 🟣 Future | [Autonomous Maintenance](AI-Autonomy) | Enable PRS to take actions in BMS analytics |
-| [mvp9-digi-twin](../issues?milestone=mvp9-digi-twin) | [➕ Create Issue](../issues/new?milestone=mvp9-digi-twin) | 🟣 Future | [Digital Twin](Digi-Twin) | Simulate environmental conditions to optimize system behavior |
+| [mvp8-ai-autonomy](../issues?milestone=mvp8-ai-autonomy) | [➕ Create Issue](../issues/new?milestone=mvp8-ai-autonomy) | 🟣 Future | [[Autonomous Maintenance App]] | Enable PRS to take actions in BMS analytics |
+| [mvp9-digi-twin](../issues?milestone=mvp9-digi-twin) | [➕ Create Issue](../issues/new?milestone=mvp9-digi-twin) | 🟣 Future | [[Digital Twin App]] | Simulate environmental conditions to optimize system behavior |
 
 
 ---
