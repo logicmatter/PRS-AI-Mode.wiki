@@ -31,7 +31,7 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 |-----|--------|-------|-------------|
 | [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) <br> [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2 ‐ PMMetrics for AI‐based Predictive Analytics]] | Identify metrics, KPIs, dashboards to support natural language queries |
 | [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) <br> [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules Interface for AI Mode]] | Rule-building UX for AI-driven compliance and automation |
-| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) <br> [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [AI WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
+| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) <br> [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
 
 
 
