@@ -15,15 +15,15 @@ This wiki supports the development of the **PRS-AI platform initiatives** — MV
 
 ---
 
-## 🎯 MVP Tracker
+## 🎯 AI Readiness MVPs
 
 Each MVP is independently scoped, tracked via issues, and documented in the wiki.
 
-### 🔧 Current Core Ebgabcenebt
+### 🔧 PRS v3.1 Core Update
 
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) | [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [mvp‐1: AI UX for PRS v3.1 (AI Mode)] | Enable AI Mode in PRS v3.1 using key UX components |
+| [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) | [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[mvp‐1: AI‐Mode PRS v3.1 UX]] | Enable AI Mode in PRS v3.1 using key UX components |
 | [mvp10-rt-gateway](../issues?milestone=mvp10-rt-gateway) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gateway) | 🟢 In Progress | [mvp‐10: Real-Time Gateway] | Enable Softdel or Niagara Realtime data collection from BMS |
 
 ---
