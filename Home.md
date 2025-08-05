@@ -30,7 +30,7 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 ### 🔧 2. New PRS Features
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[Profile IFTTT App]] | Profiles, classifications (Brick) and  define rules |
+| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[IFTTT Profiles App]] | Profiles, classifications (Brick) and  define rules |
 | [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[PMMetrics Service]] | Identify metrics, KPIs, dashboards to support natural language queries |
 | [mvp11-event](../issues?milestone=mvp11-event) | [➕ Create Issue](../issues/new?milestone=mvp11-event) | 🔵 In Research | [[Compliance Event Service]]  | Processes Rules, Metrics and generates Events and annotaitons |
 | [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [[Annotated WorkOrder App]]  | Rule-based work order creation and automation |
