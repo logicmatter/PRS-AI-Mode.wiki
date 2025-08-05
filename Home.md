@@ -19,7 +19,7 @@ This wiki supports the development of the **PRS-AI platform initiatives** — MV
 
 Each MVP is independently scoped, tracked via issues, and documented in the wiki.
 
-### 🔧 PRS v3.1 Core Update
+### 🔧 1. Enhance PRS v3.1 Core Update
 
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
@@ -27,25 +27,25 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 | [mvp10-rt-gateway](../issues?milestone=mvp10-rt-gateway) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gateway) | 🟢 In Progress | [[mvp‐10: Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
 
 ---
-### 🔧 Feature Gaps for AI Readiness
+### 🔧 2. New PRS Features
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2: PMMetrics for Analytics]] | Identify metrics, KPIs, dashboards to support natural language queries |
-| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules Processor]] | Rule-building UX for AI-driven compliance and automation |
-| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [[mvp-5: Annotated WorkOrder Management]]  | Rule-based work order creation and automation |
+| [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2: PMMetrics Service]] | Identify metrics, KPIs, dashboards to support natural language queries |
+| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules App]] | Rule-building UX for AI-driven compliance and automation |
+| [mvp11-ai-event(../issues?milestone=mvp11-ai-event) | [➕ Create Issue](../issues/new?milestone=mvp11-ai-event) | 🔵 In Research | [[mvp-11: Compliance Event Service]]  | Processes Rules, Metrics and generates Events and annotaitons |
+| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [[mvp-5:  WorkOrder App]]  | Rule-based work order creation and automation |
 
-### 🔬 AI Chat & Agentic Driven
-
+### 🔬 3. AI Chat & Agentic Feature 
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp6-ai-rag](../issues?milestone=mvp6-ai-rag) | [➕ Create Issue](../issues/new?milestone=mvp6-ai-rag) | 🔵 In Research | [AI RAG Integration](AI-RAG) | Enable natural language search with embeddings and LLM |
+| [mvp6-ai-rag](../issues?milestone=mvp6-ai-rag) | [➕ Create Issue](../issues/new?milestone=mvp6-ai-rag) | 🔵 In Research | [[mvp 6 - AI RAG Service]] | Enable natural language search with embeddings and LLM |
 | [mvp4-ai-chat](../issues?milestone=mvp4-ai-chat) | [➕ Create Issue](../issues/new?milestone=mvp4-ai-chat) | 🟢 In Progress | [mvp-4: AI ChatBot Interface for PRS](AI-Chat) | Integrate LLM-based chatbot for natural language interactions |
 | [mvp7-ai-agent](../issues?milestone=mvp7-ai-agent) | [➕ Create Issue](../issues/new?milestone=mvp7-ai-agent) | 🔵 In Research | [AI Agent Automation](AI-Agent) | Agentic strategy for automated tasks in PRS AI Mode |
 
 
 ---
 
-### 🔮 Autonomous & Sumulation Features
+### 🔮 4. Autonomous & Sumulation Features
 
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
