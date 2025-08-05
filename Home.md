@@ -23,7 +23,9 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 |-----|--------|-------|-------------|
 | [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) <br> [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[mvp‐1: AI UX for PRS v3.1 (AI Mode)]] | Enable AI Mode in PRS v3.1 using key UX components |
 
-
+| MVP | Status | Title | Description |
+|-----|--------|-------|-------------|
+| [mvp10-rt-gateway](../issues?milestone=mvp10-rt-con) <br> [➕ Create Issue](../issues/new?milestone=mvp10-realtime-gateway) | 🟢 In Progress | [[mvp‐10: Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
 
 ### 🔧 BMAD Method Augment PRS Gap Features
 
@@ -31,7 +33,7 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 |-----|--------|-------|-------------|
 | [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) <br> [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2 ‐ PMMetrics for AI‐based Predictive Analytics]] | Identify metrics, KPIs, dashboards to support natural language queries |
 | [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) <br> [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules Interface for AI Mode]] | Rule-building UX for AI-driven compliance and automation |
-| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) <br> [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
+| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) <br> [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [mvp-5: Annotate WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
 
 
 
