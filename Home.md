@@ -23,7 +23,7 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) | [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[mvp‐1: AI‐Mode PRS v3.1 UX]] | Enable AI Mode in PRS v3.1 using key UX components |
+| [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) | [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[AI‐Mode PRS v3.1 UX]] | Enable AI Mode in PRS v3.1 using key UX components |
 | [mvp10-rt-gtw](../issues?milestone=mvp10-rt-gtw) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gtw) | 🟢 In Progress | [[mvp‐10: Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
 
 ---
