@@ -24,15 +24,15 @@ Each MVP is independently scoped, tracked via issues, and documented in the wiki
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
 | [mvp1-ai-ux](../issues?milestone=mvp1-ai-ux) | [➕ Create Issue](../issues/new?milestone=mvp1-ai-ux) | 🟢 In Progress | [[mvp‐1: AI‐Mode PRS v3.1 UX]] | Enable AI Mode in PRS v3.1 using key UX components |
-| [mvp10-rt-gateway](../issues?milestone=mvp10-rt-gateway) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gateway) | 🟢 In Progress | [mvp‐10: Real-Time Gateway] | Enable Softdel or Niagara Realtime data collection from BMS |
+| [mvp10-rt-gateway](../issues?milestone=mvp10-rt-gateway) | [➕ Create Issue](../issues/new?milestone=mvp10-rt-gateway) | 🟢 In Progress | [[mvp‐10: Real-Time Gateway]] | Enable Softdel or Niagara Realtime data collection from BMS |
 
 ---
 ### 🔧 Feature Gaps for AI Readiness
 | MVP MileStone | Issue | Status | Title | Description |
 |---------------|-------|--------|-------|-------------|
-| [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [mvp‐2: PMMetrics for AI‐based Predictive Analytics] | Identify metrics, KPIs, dashboards to support natural language queries |
-| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [mvp-3: IFTTT Rules Interface for AI Mode] | Rule-building UX for AI-driven compliance and automation |
-| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [mvp-5: Annotate WorkOrder Management](AI-WordOrder) | Rule-based work order creation and automation |
+| [mvp2-ai-predict](../issues?milestone=mvp2-ai-predict) | [➕ Create Issue](../issues/new?milestone=mvp2-ai-predict) | 🟢 In Progress | [[mvp‐2: PMMetrics for Analytics]] | Identify metrics, KPIs, dashboards to support natural language queries |
+| [mvp3-ai-ifttt](../issues?milestone=mvp3-ai-ifttt) | [➕ Create Issue](../issues/new?milestone=mvp3-ai-ifttt) | 🟢 In Progress | [[mvp-3: IFTTT Rules Processor]] | Rule-building UX for AI-driven compliance and automation |
+| [mvp5-ai-wordorder](../issues?milestone=mvp5-ai-wordorder) | [➕ Create Issue](../issues/new?milestone=mvp5-ai-wordorder) | 🔵 In Research | [[mvp-5: Annotated WorkOrder Management]]  | Rule-based work order creation and automation |
 
 ### 🔬 AI Chat & Agentic Driven
 
