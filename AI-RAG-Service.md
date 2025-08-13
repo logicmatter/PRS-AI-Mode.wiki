@@ -2,6 +2,27 @@
 <img width="1842" height="658" alt="image" src="https://github.com/user-attachments/assets/f15ee06d-1bad-4598-802c-a6a7453af685" />
 
 
+# Action
+
+Prepare Data
+
+Create combined compliance views from PRS ADS, Lookup tables, and Compliance Rules in PostgreSQL.
+
+Set Up Embedding Pipeline
+
+Configure embedding generation for compliance data and user queries using Olama embedding model.
+
+Establish vector storage for embeddings with efficient indexing and similarity search.
+
+Develop RAG Backend
+
+Build backend service to handle query embedding, vector retrieval, and LLM-based answer generation.
+
+Integrate Olama LLM for contextual response generation.
+
+Build Chat Interface
+
+Create user-facing chat application for query input and answer display.
 
 
 
